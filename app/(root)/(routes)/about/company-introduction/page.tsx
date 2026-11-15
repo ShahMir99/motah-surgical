@@ -24,7 +24,7 @@ const About = async () => {
 
       {/* Letter */}
       <section className="mx-auto max-w-5xl px-5 pb-14 sm:px-6 sm:pb-20">
-        <div className="mx-auto max-w-5xl space-y-5 text-justify text-[16px] leading-relaxed text-slate-800 sm:text-[17px]">
+        <div className="mx-auto max-w-5xl space-y-5 text-center text-[16px] leading-relaxed text-slate-800 sm:text-[17px]">
           {c.greeting && (
             <p className="text-left text-[17px] font-semibold text-primary sm:text-[20px]">{c.greeting}</p>
           )}

@@ -204,42 +204,6 @@
 }
 
 /* ------------------------------------------------------------------
-   Justified paragraphs on the public site (main.site-content + footer).
-   Unlayered on purpose so it wins over Tailwind's text-left/center
-   utilities. Widths are untouched; only alignment changes.
-   ------------------------------------------------------------------ */
-.site-content p,
-footer p {
-  text-align: justify;
-  text-justify: inter-word;
-  hyphens: auto;
-}
-
-/* Centered blocks: justify every line, center the last one */
-.site-content p.text-center,
-.site-content .text-center p,
-footer p.text-center,
-footer .text-center p {
-  text-align-last: center;
-}
-
-/* Right-aligned blocks keep their last line on the right */
-footer p.text-right,
-footer .text-right p {
-  text-align-last: right;
-}
-
-@media (min-width: 1024px) {
-  .site-content .lg\:text-left p,
-  footer .lg\:text-left p {
-    text-align-last: auto;
-  }
-  footer .lg\:text-right p {
-    text-align-last: right;
-  }
-}
-
-/* ------------------------------------------------------------------
    Mobile / tablet hardening.
 
    Desktop (lg and up) is untouched: every rule below is either a
@@ -271,22 +235,4 @@ body {
 .site-content video,
 .site-content iframe {
   max-width: 100%;
-}
-
-
-/* Justified copy turns into rivers of whitespace in a ~320px column,
-   so phones get normal ragged-right text. Tablets and desktop keep
-   the justified setting. */
-@media (max-width: 639px) {
-  .site-content p,
-  footer p {
-    text-align: left;
-    text-align-last: auto;
-  }
-  .site-content p.text-center,
-  .site-content .text-center p,
-  footer p.text-center,
-  footer .text-center p {
-    text-align: center;
-  }
 }
