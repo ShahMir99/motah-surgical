@@ -252,6 +252,12 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-start gap-3">
+                <Mail size={18} className="mt-0.5 shrink-0" />
+                <a href="mailto:info@motah-surgical.com" className="break-all hover:underline">
+                  sales@motah-surgical.com
+                </a>
+              </li>
+              <li className="flex items-start gap-3">
                 <MapPin size={18} className="mt-0.5 shrink-0" />
                 <span className="leading-relaxed">
                   5208 Al Amir Bandar Ibn Abdul Aziz, Al Khalij, Riyadh 13224
